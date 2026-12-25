@@ -1,0 +1,14 @@
+name: FullJoinBypass
+version: "${version}"
+main: dev.example.fulljoinbypass.FullJoinBypassPlugin
+api-version: "${apiVersion}"
+description: Allows players with fulljoin.bypass to join when the server is full.
+author: Example
+
+softdepend:
+  - Vault
+
+permissions:
+  fulljoin.bypass:
+    description: Allows joining when the server has reached its player limit.
+    default: false
